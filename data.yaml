@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Glass', 'Metal', 'Paper', 'Plastic', 'PlasticBag']
+
+roboflow:
+  workspace: pbl-5
+  project: datasetv3-7xydc
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/pbl-5/datasetv3-7xydc/dataset/1
